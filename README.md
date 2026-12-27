@@ -1,5 +1,5 @@
 # Louisville City FC - 2027 Roster Construction
-Independent offseason analytics case study evaluating positional priorities for the 2027 USL Championship season, anchored to the **12/7/26 Roster Update**,**2026 regular season performance**, and **2023-2026 historical context**.
+Independent offseason analytics case study evaluating positional priorities for the 2027 USL Championship season, anchored to the **12/7/26 Roster Update**, **2026 regular season performance**, and **2023-2026 historical context**.
 
 **Disclaimer:** Independent case study not affiliated with or influenced by Louisville City FC. Outputs are analytical suggestions based on public data, not to be used for official club decisions.
 
